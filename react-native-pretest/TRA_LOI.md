@@ -140,9 +140,9 @@ Xóa nội dung trong ô nhập và kết quả đã lưu, đưa ứng dụng v�
 ## THÔNG TIN NỘP BÀI
 
 - GitHub repository: https://github.com/dianh2456/React-Native/tree/main/react-native-pretest
-- Commit khi hết giờ: [Chưa trả lời]
+- Commit khi hết giờ: 7a65a32
 - Đã đưa App.js: Có
 - Đã đưa TRA_LOI.md: Có
 - Đã bổ sung README.md: Có
 
-> Lưu ý: ghi rõ "Chưa kiểm chứng" nếu chưa thực hiện ca kiểm thử thực tế.
+
