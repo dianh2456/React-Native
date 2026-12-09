@@ -244,8 +244,9 @@ Mã nguồn Component ProductCard được tách riêng để hiển thị thôn
 ### Ảnh 10 – Cấu trúc mã nguồn
 
 Mã nguồn ứng dụng được tổ chức thành các Component và thư mục dữ liệu riêng biệt.
+<img width="216" height="735" alt="10_CauTrucMaNguon" src="https://github.com/user-attachments/assets/147a44a6-35f7-427b-a35f-06865d396059" />
 
-![Cấu trúc mã nguồn](images/10_CauTrucMaNguon.png)
+
 
 ## 8. Hướng dẫn chạy ứng dụng
 
