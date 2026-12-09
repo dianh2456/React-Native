@@ -122,19 +122,23 @@ quantity * price
 
 ### Ảnh 02 – Mã nguồn Component Header
 
-![Header](images/02.png)
+<img width="837" height="671" alt="02" src="https://github.com/user-attachments/assets/1a46c2c2-e27a-42c2-b87e-d35a3e344eaa" />
+
 
 ### Ảnh 03 – Mã nguồn Component Main
 
-![Main](images/03.png)
+<img width="907" height="672" alt="03" src="https://github.com/user-attachments/assets/c2d638bd-0300-433c-98ad-0d5321262490" />
+
 
 ### Ảnh 04 – Mã nguồn Component Footer
 
-![Footer](images/04.png)
+<img width="939" height="678" alt="04" src="https://github.com/user-attachments/assets/c034eadc-329f-4dae-9230-b45d40d8f2e9" />
+
 
 ### Ảnh 05 – Giao diện sau khi thay đổi số lượng
 
-![Thay đổi số lượng](images/05.png)
+<img width="1581" height="798" alt="05" src="https://github.com/user-attachments/assets/4da012e9-7f67-46cb-86f5-4b880eb8b6f6" />
+
 
 ## 9. Kết luận
 
