@@ -187,10 +187,11 @@ Thuộc tính `flexWrap` cho phép các thẻ sản phẩm tự động xuống 
 ## 7. Hình ảnh minh chứng
 
 ### Ảnh 01 – Giao diện chính
+<img width="1569" height="796" alt="01_GiaoDienChinh" src="https://github.com/user-attachments/assets/1a80fa8d-1bae-4b84-8a0f-d6804746fa56" />
 
 Giao diện ứng dụng TECH ZONE sử dụng màu xanh băng và trắng bạc, hiển thị thông tin sinh viên và danh sách sản phẩm.
 
-![Giao diện chính](images/01_GiaoDienChinh.png)
+
 
 ### Ảnh 02 – Thông số màn hình
 
